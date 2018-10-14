@@ -16,5 +16,5 @@ Many devices are preventing apps from running in the background by default. Here
 * **Memory Optimization**: Should be located under **Settings > Additional Settings > Developer Options > Memory Optimization**. Turn it off. 
 
 ## Other Devices
-* If your device isn't listed or you're still having trouble, you might find some more useful hints by searching <YOU DEVICE> + "allow background apps"
+* If your device isn't listed or you're still having trouble, you might find some more useful hints by searching YOUR_DEVICE + "allow background apps"
 * If your device supports it, you might also consider flashing it with a community ROM like LineageOS. These tend to be a little more friendly towards background apps in my experience.
